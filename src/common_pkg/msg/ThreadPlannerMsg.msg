@@ -1,0 +1,9 @@
+std_msgs/Header header
+nav_msgs/OccupancyGrid occupancy_grid
+nav_msgs/Path path
+# 需要录制摇杆的方向指令。
+float64 joy_direction
+# 积分球的子过程
+float64[] x
+float64[] y
+float64[] yaw

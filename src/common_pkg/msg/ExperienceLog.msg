@@ -1,0 +1,10 @@
+std_msgs/Header header
+int8 status
+int64 timestamp
+float64 acc_x
+float64 acc_y
+float64 jerk_x
+float64 jerk_y
+float64 angle_plan_delta
+float64 angle_joy_delta
+float64 angle_plan_joy_diff

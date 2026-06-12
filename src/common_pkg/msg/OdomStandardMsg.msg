@@ -1,0 +1,9 @@
+std_msgs/Header header
+sensor_msgs/PointCloud2 scan
+sensor_msgs/PointCloud2 link_cloud
+sensor_msgs/PointCloud2 lidar_pose
+geometry_msgs/PoseWithCovariance pose
+nav_msgs/Odometry odom
+int32 sequence_number
+std_msgs/Header start_stamp
+int32 lidar_id

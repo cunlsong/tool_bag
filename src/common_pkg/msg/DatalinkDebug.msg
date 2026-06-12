@@ -1,0 +1,7 @@
+std_msgs/Header header
+float64 cmd_vel_planner_delay_time
+float64 cmd_vel_planner_delay_last_time
+float64 cmd_vel_planner_delay_average
+float64 cmd_vel_planner_delay_variance
+float64 cmd_vel_planner_delay_last_average
+float64 cmd_vel_planner_delay_last_variance

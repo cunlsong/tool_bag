@@ -1,0 +1,10 @@
+std_msgs/Header header
+nav_msgs/Odometry odometry
+uint8 planner_mode
+int64 frame_seq
+int64 reset_seq
+bool reset_keep
+bool has_degeneration
+bool has_slip_high
+bool left_lidar_status
+bool right_lidar_status

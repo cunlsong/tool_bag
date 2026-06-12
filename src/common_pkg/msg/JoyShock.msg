@@ -1,0 +1,2 @@
+uint8 joy_shock_mode
+uint16 joy_shock_time

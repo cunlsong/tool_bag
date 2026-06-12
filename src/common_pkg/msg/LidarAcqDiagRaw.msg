@@ -1,0 +1,9 @@
+std_msgs/Header header
+string lidar_name
+uint8 sensor_id
+string lidar_sn
+string source
+uint32 bot_state_code
+uint32 acq_state_code
+uint32 acq_fw_version
+uint32 acq_hw_version

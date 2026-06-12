@@ -1,0 +1,16 @@
+std_msgs/Header header
+float64[] vehicle_x
+float64[] vehicle_y
+float64[] vehicle_yaw
+float64[] goal_potential
+float64[] voronoi_potential
+float64[] front_wheel_cost
+float64[] back_wheel_cost
+float64[] esdf_vehicle_cost
+float64[] esdf_vehicle_dist
+float64[] min_left_dist
+float64[] min_left_cost
+float64[] min_right_dist
+float64[] min_right_cost
+float64[] min_front_dist
+float64[] min_back_dist

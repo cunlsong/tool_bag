@@ -1,0 +1,9 @@
+uint8 is_charging
+uint8 battery_percentage
+uint8 on_seat
+uint8 current_awas_mode
+uint8 charge_connection
+uint8 battery_charge_status
+uint8 safety_belt_on
+uint8 temp2
+uint8 temp3

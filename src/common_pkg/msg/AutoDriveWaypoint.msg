@@ -1,0 +1,12 @@
+std_msgs/Header header
+float64 x
+float64 y
+float64 yaw
+float64 must_arrived_dist_tol
+float64 must_arrived_yaw_tol
+float64 v
+float64 w
+uint8 is_must_arrived
+uint8 is_yaw_must_control
+uint8 is_manual
+uint32 hash_id

@@ -1,0 +1,8 @@
+vosk-model-cn-0.22/
+*.fst
+*.mdl
+*.carpa
+*.raw
+*.bag
+build/
+logs/
